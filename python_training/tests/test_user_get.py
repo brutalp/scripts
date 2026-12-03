@@ -27,6 +27,6 @@ class TestUserGet(BaseCase):
             headers = {"X-CSRF-Token": token},
             cookies = {"auth_sid": auth_sid}
         )
-        expected_fields = ["username", "email", "firstName", "lastName"]
 
+        expected_fields = ["username", "email", "firstName", "lastName"]
         Assertions.assert_json_has_keys(response2, expected_fields)
