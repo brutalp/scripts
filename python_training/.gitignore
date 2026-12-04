@@ -30,6 +30,7 @@ ENV/
 .coverage.*
 coverage.xml
 htmlcov/
+logs/*
 
 # Отчеты Allure (папки с результатами прогонов)
 allure-results/
